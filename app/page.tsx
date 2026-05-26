@@ -5,18 +5,24 @@ export default function Home() {
       description:
         "シンプルで使いやすい勤怠管理をサポートするアプリです。打刻・申請・承認などの機能を実装しました。",
       tech: ["Laravel", "PHP", "JavaScript", "MySQL"],
+      demoUrl: "https://attendance-app.vercel.app",
+      githubUrl: "https://github.com/izumiyukari/coachtech-attendance.git",
     },
     {
       title: "フリマアプリ",
       description:
         "だれでも簡単に出品・購入できるフリマアプリです。商品一覧・詳細・出品・編集・購入機能を備えています。",
       tech: ["Laravel", "PHP", "JavaScript", "MySQL"],
+      demoUrl: "https://attendance-app.vercel.app",
+      githubUrl: "https://github.com/izumiyukari/coachtech-flea-market.git",
     },
     {
       title: "お問い合わせフォーム",
       description:
         "シンプルで使いやすいお問い合わせフォームです。バリデーション・メール送信機能を実装しました。",
       tech: ["HTML", "CSS", "JavaScript", "PHP"],
+      demoUrl: "https://attendance-app.vercel.app",
+      githubUrl: "https://github.com/izumiyukari/fashionably-late.git",
     },
   ];
 
@@ -199,13 +205,23 @@ export default function Home() {
                 </div>
 
                 <div className="flex gap-4">
-                  <button className="bg-[#E8B4B8] text-white px-6 py-3 rounded-full text-sm tracking-widest">
+                  <a
+                    href={work.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-[#E8B4B8] text-white px-6 py-3 rounded-full text-sm tracking-widest"
+                  >
                     DEMO
-                  </button>
+                  </a>
 
-                  <button className="border border-[#E8B4B8] text-[#d79ea5] px-6 py-3 rounded-full text-sm tracking-widest">
+                  <a
+                    href={work.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="border border-[#E8B4B8] text-[#d79ea5] px-6 py-3 rounded-full text-sm tracking-widest"
+                  >
                     GitHub
-                  </button>
+                  </a>
                 </div>
               </div>
             ))}
